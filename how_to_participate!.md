@@ -9,7 +9,7 @@ One repository is created per each artist participant, in which they will create
 
 At the end of the cycle, those who can be present will get together in the Dispersion Lab to improvise together, using our instruments. Shortly after, each repository will be reassigned to another participant, and the cycle will repeat. 
 
-## What [Michael Palumbo](http://github.com/michaelpalumbo) will be up to:
+#### What [Michael Palumbo](http://github.com/michaelpalumbo) will be up to:
 
 Participating in the same capacity as each of you, plus: 
 
