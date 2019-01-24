@@ -1,6 +1,6 @@
 
 **TL;DR**
-We'll be co-creating, performing, and composing for audio/visual/audiovisual instruments on a regular basis. All work is done publicly and is open source via github.
+We'll be co-creating, performing, and composing for audio/visual/audiovisual instruments on a regular basis. All work is done publicly and is open source via github. 
 
 ## The structure of participation
 The process of this project is one of cycles, each spanning days or weeks as determined in advance. The first cycle involves the following:
