@@ -1,4 +1,4 @@
-## participants:
+## Participants:
 Start with the [how to participate! page](https://github.com/dispersionlab/welcome/wiki/.-how_to_participate)
 
 ## Joining
