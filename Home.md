@@ -1,3 +1,6 @@
+## What is this?
+GitShow is a distributed, pro-hacking and open-source electronic music composition and instrument design experiment under development and direction by Michael Palumbo and Dr. Doug Van Nort of the Dispersion Lab.
+
 ## Participants:
 Start with the [how to participate! page](https://github.com/dispersionlab/welcome/wiki/.-how_to_participate)
 
