@@ -7,7 +7,9 @@ The process of this project is one of cycles, each spanning days or weeks as det
 
 One repository is created per each artist participant, in which they will create an instrument in max/msp, compose a text-based score for it, and record it. They must commit a **working version** of the instrument to the repository before the end of the phase, and inform me of the [commit hash that points to this specific version](https://github.com/dispersionlab/welcome/wiki/some-git-ref-pertinent-to-this-project). 
 
-At the end of the cycle, those who can be present will get together in the Dispersion Lab to improvise together, using our instruments. Shortly after, each repository will be reassigned to another participant, and the cycle will repeat. 
+At the end of the cycle, those who can be present will get together in the Dispersion Lab to improvise together, using our instruments. Shortly after, write privileges to each repository will be reassigned to another participant. Each cycle from this point on look like this:
+
+1. Re-assigned to new repository 
 
 #### What [Michael Palumbo](http://github.com/michaelpalumbo) will be up to:
 
