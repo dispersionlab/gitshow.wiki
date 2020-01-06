@@ -26,9 +26,9 @@ choco install git.install
 
 # Setup a github account 
 
-1. Join [here](https://education.github.com/pack)
+1. Create account here [here](https://education.github.com/pack) (if you already have one, skip to step 2 below)
 
-2. post your username in [the gitshow join thread](https://github.com/dispersionlab/gitshow/issues/6)*
+2. post your username in [the gitshow join thread](https://github.com/dispersionlab/gitshow/issues/6)
 
 # Download a Markdown editor
 
