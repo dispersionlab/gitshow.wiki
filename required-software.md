@@ -38,7 +38,7 @@ OSX: [https://macdown.uranusjr.com/](https://macdown.uranusjr.com/)
 
 Windows/Linux: [http://pad.haroopress.com/user.html#download](http://pad.haroopress.com/user.html#download)
 
-... or one of your own choice...
+... or one of your own choice, but we recommend these apps because they show both the code and live preview in separate contexts.
 
 
 # Download VCV Rack, create a free account
