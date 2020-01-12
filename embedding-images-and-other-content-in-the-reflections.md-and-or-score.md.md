@@ -4,7 +4,12 @@ To include images or other files in the reflections or score markdown:
 
 1. add the image/other files to the folder '/extensions' (create it if it doesn't yet exist). 
 
-2. in the markdown file (i.e. score.md), embed the image using relative path syntax:
+2. Tell git to track the new image
+```shell
+git add /extensions/nameOfImageFile.png
+```
+
+3. in the markdown file (i.e. score.md), embed the image using relative path syntax:
 
 ```markdown
 ![image name or some text or whatever](extensions/nameOfImageFile.png)
