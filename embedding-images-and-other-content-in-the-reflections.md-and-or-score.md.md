@@ -1,4 +1,4 @@
-Based on [issue #14](https://github.com/dispersionlab/gitshow/issues/14)
+Based on [issue #14](https://github.com/dispersionlab/gitshow/issues/14) - many thanks to @lorenaSalome
 
 To include images or other files in the reflections or score markdown:
 
