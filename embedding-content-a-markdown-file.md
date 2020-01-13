@@ -18,3 +18,7 @@ git add /extensions/nameOfImageFile.png
 For reference, this github user demonstrates in detail:
 
 https://github.com/mark-anders/relative-image-url
+
+### unsupported media types
+
+So far we have found that video files cannot be embedded into github-flavoured markdown. It's possible that audio files can't be either. Best bet is to check how your score.md behaves on the web by going to your repository's url on github.com and clicking on 'score.md'
