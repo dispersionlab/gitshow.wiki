@@ -1,6 +1,6 @@
 Based on [issue #14](https://github.com/dispersionlab/gitshow/issues/14) - many thanks to @lorenaSalome
 
-![](https://media.giphy.com/media/m12EDnP8xGLy8/giphy.gif)
+![](https://github.com/dispersionlab/gitshow/blob/master/docs/modular.gif)
 
 To include images, gifs, or other files in the reflections or score markdown:
 
