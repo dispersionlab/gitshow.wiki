@@ -12,7 +12,7 @@ git --version
 ```
 If the version is older than 2.24.1, you'll need to use 'git checkout'. I've updated the command where appropriate, so just remember which one you need to use. Thanks!
 
-## Step 1: work in master, merge if needed
+## Step 1: ensure master is up to date, merge if needed
 Need to ensure your repo is pointed at master branch and is up to date:
 
 ```shell
@@ -32,6 +32,7 @@ git checkout master
 
 ## if you need to bring and changes from the other branch into master, do a merge
 git merge nameOfOtherBranch
+### IMPORTANT: Only merge development branches! Do not merge the branches we made in class: soundcheck, improvisation, scorePerformance
 
 # otherwise, check to see if you need to push your work
 git status
