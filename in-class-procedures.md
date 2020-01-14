@@ -62,6 +62,8 @@ git checkout -b week2performance
 # tell origin to track your new branch
 git push -u origin week2performance
 
+## IMPORTANT: DO NOT MERGE THIS BRANCH INTO MASTER
+
 ```
 
 ### after your performance
@@ -91,6 +93,9 @@ git checkout -b week2improvisation
 
 # tell origin to track your new branch
 git push -u origin week2improvisation
+
+## IMPORTANT: DO NOT MERGE THIS BRANCH INTO MASTER
+
 
 ```
 
