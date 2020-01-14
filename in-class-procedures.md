@@ -34,7 +34,33 @@ git commit -am "message..."
 git push
 ```
 
-## Step 2: Improvisation session
+## Step 2: Score performance
+
+Next, create a new branch for your score performance session:
+
+```shell
+# make sure you're on the up-to-date master branch
+git branch
+
+git switch master
+
+# create a branch called 'week2performance'
+git switch -c week2performance
+
+# tell origin to track your new branch
+git push -u origin week2performance
+
+```
+
+### after your performance
+
+save and commit any changes to the patch. push the changes to origin
+
+```
+git push
+```
+
+## Step 3: Improvisation session
 Next, create a new branch for our improvisation session:
 
 ```shell
@@ -62,31 +88,7 @@ save and commit any last changes to the patch. push the changes to origin
 git push
 ```
 
-## Step 3: Score performance
-
-Next, create a new branch for your score performance session:
-
-```shell
-# make sure you're on the up-to-date master branch
-git branch
-
-git switch master
-
-# create a branch called 'week2performance'
-git switch -c week2performance
-
-# tell origin to track your new branch
-git push -u origin week2performance
-
-```
-
-### after your performance
-
-save and commit any changes to the patch. push the changes to origin
-
-```
-git push
-```
+## Step 4 Concluding
 
 Switch back to master. **ensure the patch.vcv and score.md have not been modified since the completion of Step 1.** If they have, run 
 
