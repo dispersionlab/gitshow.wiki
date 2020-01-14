@@ -88,7 +88,7 @@ save and commit any last changes to the patch. push the changes to origin
 git push
 ```
 
-## Step 4 Concluding
+## Step 4: Concluding
 
 Switch back to master. **ensure the patch.vcv and score.md have not been modified since the completion of Step 1.** If they have, run 
 
