@@ -6,6 +6,7 @@ Ensure you have committed & pushed changes to each of the 4 artefact files in yo
 	- patch
 	- reflections
 
+
 ## Step 1: work in master, merge if needed
 Need to ensure your repo is pointed at master branch and is up to date:
 
@@ -50,9 +51,10 @@ git push -u origin week2improvisation
 
 ```
 
-For the improvisation: keep your terminal window open alongside a view of VCV rack. as you make changes to VCV rack, save and commit them. This multitasking will not be easy, but try! *note* I'm working on a script to auto-commit during the improvisation for next week, but I want to have you do it intentionally first. 
+### During the improvisation: 
+keep your terminal window open alongside a view of VCV rack. as you make changes to VCV rack, save and commit them. This multitasking will not be easy, but try! *note* I'm working on a script to auto-commit during the improvisation for next week, but I want to have you do it intentionally first. 
 
-#### after your improvisation session
+### after your improvisation session
 
 save and commit any last changes to the patch. push the changes to origin
 
@@ -78,7 +80,7 @@ git push -u origin week2performance
 
 ```
 
-#### after your performance
+### after your performance
 
 save and commit any changes to the patch. push the changes to origin
 
