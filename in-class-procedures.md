@@ -6,6 +6,11 @@ Ensure you have committed & pushed changes to each of the 4 artefact files in yo
 	- patch
 	- reflections
 
+**important:** One of the commands ('git switch') on this page requires git 2.24.1. To check your git version, run
+```shell
+git --version
+```
+If the version is older than 2.24.1, you'll need to use 'git checkout'. I've updated the command where appropriate, so just remember which one you need to use. Thanks!
 
 ## Step 1: work in master, merge if needed
 Need to ensure your repo is pointed at master branch and is up to date:
@@ -22,6 +27,8 @@ git commit -am "message about the changes"
 
 ## switch to master branch
 git switch master
+### or for earlier git versions:
+git checkout master
 
 ## if you need to bring and changes from the other branch into master, do a merge
 git merge nameOfOtherBranch
@@ -43,9 +50,13 @@ Next, create a new branch for your score performance session:
 git branch
 
 git switch master
+### or for earlier git versions:
+git checkout master
 
 # create a branch called 'week2performance'
 git switch -c week2performance
+### or for earlier git versions:
+git checkout -b week2performance
 
 # tell origin to track your new branch
 git push -u origin week2performance
@@ -68,9 +79,14 @@ Next, create a new branch for our improvisation session:
 git branch
 
 git switch master
+### or for earlier git versions:
+git checkout master
+
 
 # create a branch called 'week2Improvisation'
 git switch -c week2improvisation
+### or for earlier git versions:
+git checkout -b week2improvisation
 
 # tell origin to track your new branch
 git push -u origin week2improvisation
@@ -90,7 +106,7 @@ git push
 
 ## Step 4: Concluding
 
-Switch back to master. **ensure the patch.vcv and score.md have not been modified since the completion of Step 1.** If they have, run 
+Switch/checkout back to master. **ensure the patch.vcv and score.md have not been modified since the completion of Step 1.** If they have, run 
 
 ```shell
 git stash
