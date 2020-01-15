@@ -2,7 +2,7 @@
 ### [Required Software](https://github.com/dispersionlab/gitshow/wiki/required-software)
 
 # GitShow Artefacts
-### [module.js[(https://github.com/dispersionlab/gitshow/wiki/module.js)
+### [module.js](https://github.com/dispersionlab/gitshow/wiki/module.js)
 
 # Working with Git
 ### [git Basics](https://github.com/dispersionlab/gitshow/wiki/using-git)
