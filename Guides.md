@@ -1,3 +1,1 @@
-Work in progress...
-
-[Optimizing VCV Rack for laptops]()
+[Optimizing VCV Rack for laptops](https://github.com/dispersionlab/gitshow/wiki/Optimizing-VCV-Rack)
