@@ -1,5 +1,10 @@
 # VSL weekly class preparation:
 
+## new as of week 3: improv filewatcher
+Please clone this repo: https://github.com/dispersionlab/gitshowImprov
+
+
+
 Ensure you have committed & pushed changes to each of the 4 artefact files in your repo before 11:59pm on Sundays:
 	- score
 	- recording
